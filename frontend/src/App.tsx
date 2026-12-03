@@ -12,6 +12,7 @@ import LoginPage from "./pages/LoginPage";
 import DashboardPage from "./pages/DashboardPage";
 import ProductsPage from "./pages/ProductsPage";
 import SalesPage from "./pages/SalesPage";
+import CustomersPage from "./pages/CustomersPage";
 
 /**
  * Top layout for all authenticated pages (dashboard, products, sales)
@@ -47,6 +48,9 @@ const AppLayout: React.FC = () => {
             <NavLink to="/sales" className={navClass}>
               Sales
             </NavLink>
+            <NavLink to="/customers" className={navClass}>
+              Customers
+            </NavLink>
           </nav>
 
           <button className="secondary-btn" onClick={handleLogout}>
@@ -76,6 +80,7 @@ const App: React.FC = () => {
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/sales" element={<SalesPage />} />
+          <Route path="/customers" element={<CustomersPage />} />
         </Route>
 
         {/* Fallback: unknown path → Login */}

@@ -24,7 +24,7 @@ const AppLayout: React.FC = () => {
     isActive ? "app-nav-link app-nav-link-active" : "app-nav-link";
 
   const handleLogout = () => {
-    // real auth token/session clear
+    // Return to the demo login; this frontend does not maintain an authenticated session.
     navigate("/login");
   };
 

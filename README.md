@@ -1,166 +1,59 @@
-# Business Inventory & Sales Management System  
-Full-stack inventory and sales management system built with **React (Vite + TypeScript)** on the frontend and **Spring Boot + H2 Database** on the backend.
+# Business Inventory System
 
-This project demonstrates practical implementation of product management, sales tracking, stock updates, and real-time business metrics.
+A React and TypeScript frontend for managing products, customers, sales and inventory summaries. The interface connects to a separately hosted API; the backend source code is not included in this repository.
 
----
+## Features
 
-## 📌 Features
+- Dashboard with product, low-stock and revenue summaries
+- Product list with category, price and stock information
+- Sales form with product selection and automatic total calculation
+- Customer page
+- Login screen and route-based navigation
+- Mock inventory data for selected views when the API is unavailable
 
-### 🔹 Frontend (React + Vite + TypeScript)
-- Dashboard with:
-  - Total Products
-  - Low Stock Count
-  - Monthly Revenue
-- Products Page:
-  - Product Listing Table
-  - Category, Price, Stock View
-  - Mock data fallback when backend not running
-- Sales Page:
-  - Product Dropdown
-  - Quantity Selection
-  - Auto Price Calculation
-- Clean UI with simple responsive layout
-- Modular folder-based architecture
+## Tech stack
 
----
-
-### 🔹 Backend (Spring Boot + H2 Database)
-- REST APIs:
-  - `GET /api/products` – Fetch all active products
-  - `GET /api/dashboard/summary` – Business metrics
-  - `POST /api/sales` – Create new sales orders
-- In-memory H2 Database (NO external DB required)
-- Auto data seeding using DataInitializer
-- JPA Entities:
-  - Product
-  - SalesOrder
-  - SalesItem
-- Automatic stock deduction after each sale
-- CORS Enabled
-- No API keys required
-
----
-
-## 📂 Project Structure (Monorepo)
-
-```
-business-inventory-system/
-│
-├── backend/
-│   ├── pom.xml
-│   └── src/main/java/com/inventory/...
-│
-└── frontend/
-    ├── package.json
-    ├── index.html
-    └── src/
-        ├── App.tsx
-        ├── main.tsx
-        ├── pages/
-        ├── api/
-        └── mock/
-```
-
----
-
-## ⚙️ Tech Stack
-
-### Frontend
-- React
+- React 18
 - TypeScript
 - Vite
+- React Router
 - Axios
 - CSS
 
-### Backend
-- Java 17
-- Spring Boot 3
-- Spring Web
-- Spring Data JPA
-- H2 Database (in-memory)
+## Run locally
 
----
-
-## 🖥️ How to Run Locally
-
-### 🔹 Backend
+Requirements: Node.js and npm.
 
 ```bash
-cd backend
-mvn spring-boot:run
-```
-
-Backend URL:
-
-```
-http://localhost:8080
-```
-
----
-
-### 🔹 Frontend
-
-```bash
-cd frontend
+git clone https://github.com/kadaridhaman22/Business-Inventory-System.git
+cd Business-Inventory-System/frontend
 npm install
 npm run dev
 ```
 
-Frontend URL:
+Open the local URL printed by Vite (usually `http://localhost:5173`).
 
+## API configuration
+
+Set `VITE_API_BASE_URL` in `frontend/.env` to the base URL of the backend service. The frontend currently calls these endpoints:
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| GET | `/api/products` | Load products |
+| GET | `/api/dashboard/summary` | Load dashboard totals |
+| POST | `/api/sales` | Create a sale |
+
+The API service is deployed separately, so confirm that its URL is active before using live data.
+
+## Project structure
+
+```text
+frontend/
+├── src/
+│   ├── api/       # Axios client and API calls
+│   ├── components/
+│   ├── mock/      # Fallback sample data
+│   └── pages/     # Login, dashboard, products and sales
+├── index.html
+└── package.json
 ```
-http://localhost:5173
-```
-
----
-
-## 🧪 Sample API Endpoints
-
-### Products  
-```
-GET /api/products
-```
-
-### Dashboard Summary  
-```
-GET /api/dashboard/summary
-```
-
-### Create New Sale  
-```
-POST /api/sales
-```
-
-Request Body:
-
-```json
-{
-  "customerName": "John Doe",
-  "items": [
-    { "productId": 1, "quantity": 2 },
-    { "productId": 3, "quantity": 1 }
-  ]
-}
-```
-
----
-
-## 🚀 Future Enhancements
-- JWT Authentication  
-- Admin Panel  
-- Advanced Product Search  
-- PDF Invoice Generator  
-- MySQL/PostgreSQL Integration  
-- Graph-based Analytics Dashboard  
-
----
-
-## 📜 License
-MIT License
-
----
-
-## 👤 Author
-**Business Inventory & Sales Management System**  
-Developed as a full-stack portfolio project using modern web technologies.

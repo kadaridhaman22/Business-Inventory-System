@@ -1,6 +1,7 @@
 // frontend/src/pages/ProductsPage.tsx
 
 import React, { useEffect, useMemo, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import api from "../api/client";
 import { mockProducts, Product } from "../mock/inventory";
 
@@ -11,6 +12,7 @@ type ProductsResponse = {
 };
 
 const ProductsPage: React.FC = () => {
+  const navigate = useNavigate();
   const [products, setProducts] = useState<ProductRow[]>(mockProducts);
   const [search, setSearch] = useState("");
   const [loading, setLoading] = useState(true);
@@ -62,8 +64,8 @@ const ProductsPage: React.FC = () => {
           </div>
 
           <div className="bi-products-header-right">
-            <button className="bi-products-button-ghost">Open sales</button>
-            <button className="bi-products-button-primary">+ Add product</button>
+            <button className="bi-products-button-ghost" onClick={() => navigate("/sales")}>Open sales</button>
+            <button className="bi-products-button-primary" disabled title="Product creation is not available yet">Add product (coming soon)</button>
           </div>
         </header>
 

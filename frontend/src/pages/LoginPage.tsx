@@ -56,8 +56,8 @@ const LoginPage: React.FC = () => {
           <div className="login-stats-row">
             <div className="login-stat-card">
               <div className="login-stat-label">Pages</div>
-              <div className="login-stat-value">03</div>
-              <div className="login-stat-foot">Dashboard, products, sales</div>
+              <div className="login-stat-value">04</div>
+              <div className="login-stat-foot">Dashboard, products, sales, customers</div>
             </div>
             <div className="login-stat-card">
               <div className="login-stat-label">API</div>

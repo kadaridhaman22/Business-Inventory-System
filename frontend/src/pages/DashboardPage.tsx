@@ -197,7 +197,7 @@ const DashboardPage: React.FC = () => {
             <div className="bi-dashboard-line-chart">
               {d.inventorySeries.map((point, idx) => (
                 <div
-                  key={point.label}
+                  key={`${point.label}-${idx}`}
                   className="bi-dashboard-line-chart-bar"
                   style={{
                     height: `${40 + point.value / 10}px`,

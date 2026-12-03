@@ -1413,3 +1413,243 @@ body {
   padding: 24px 32px 40px 32px; /* */
   box-sizing: border-box;
 }
+
+
+/* -------------------------------------------------
+   Customers page
+------------------------------------------------- */
+
+.customers-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  color: #111827;
+}
+
+.customers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+
+.customers-title {
+  margin: 0 0 5px;
+  font-size: 24px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+.customers-subtitle {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.customers-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.customers-stat-card,
+.customers-table-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.customers-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 16px;
+}
+
+.customers-stat-label,
+.customers-stat-subtitle {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.customers-stat-value {
+  color: #111827;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.customers-stat-accent {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.customers-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.customers-filters,
+.customers-add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.customers-search,
+.customers-select,
+.customers-add-input,
+.customers-add-select {
+  min-height: 38px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  background: #ffffff;
+  padding: 8px 11px;
+  color: #111827;
+  font: inherit;
+  font-size: 13px;
+}
+
+.customers-search {
+  min-width: 220px;
+}
+
+.customers-add-input {
+  width: 150px;
+}
+
+.customers-add-button {
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.customers-add-button:hover {
+  background: #1d4ed8;
+}
+
+.customers-table-card {
+  overflow: hidden;
+}
+
+.customers-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 17px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.customers-table-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.customers-table-meta {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.customers-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.customers-table th,
+.customers-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  white-space: nowrap;
+}
+
+.customers-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.customers-name-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.customers-name {
+  color: #111827;
+  font-weight: 650;
+}
+
+.customers-email {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.customers-segment-pill {
+  display: inline-flex;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 4px 9px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.customers-empty {
+  padding: 24px !important;
+  color: #6b7280;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .customers-stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .customers-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 560px) {
+  .customers-stats-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .customers-add-form,
+  .customers-filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .customers-add-input,
+  .customers-search {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .customers-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

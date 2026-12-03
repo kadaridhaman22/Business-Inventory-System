@@ -126,13 +126,13 @@ const SalesPage: React.FC = () => {
 
           <div className="bi-sales-header-right">
             <div className="bi-sales-toggle-group">
-              <button className="bi-sales-toggle bi-sales-toggle-active">
+              <button type="button" disabled className="bi-sales-toggle bi-sales-toggle-active">
                 This week
               </button>
-              <button className="bi-sales-toggle">This month</button>
+              <button type="button" disabled className="bi-sales-toggle">This month</button>
             </div>
-            <button className="bi-products-button-ghost">
-              Download report
+            <button className="bi-products-button-ghost" disabled title="Report export is not available yet">
+              Export coming soon
             </button>
           </div>
         </header>
@@ -172,11 +172,11 @@ const SalesPage: React.FC = () => {
             <header className="bi-dashboard-card-header">
               <p className="bi-dashboard-card-title">Revenue overview</p>
               <div className="bi-sales-toggle-group">
-                <button className="bi-sales-toggle bi-sales-toggle-active">
+                <button type="button" disabled className="bi-sales-toggle bi-sales-toggle-active">
                   Today
                 </button>
-                <button className="bi-sales-toggle">This week</button>
-                <button className="bi-sales-toggle">This month</button>
+                <button type="button" disabled className="bi-sales-toggle">This week</button>
+                <button type="button" disabled className="bi-sales-toggle">This month</button>
               </div>
             </header>
 

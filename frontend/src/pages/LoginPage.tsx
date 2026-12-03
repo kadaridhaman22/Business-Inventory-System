@@ -39,47 +39,46 @@ const LoginPage: React.FC = () => {
             <div className="login-brand-text">
               <span className="login-brand-title">Business Inventory OS</span>
               <span className="login-brand-subtitle">
-                Control stock, orders & revenue in real time.
+                Inventory and sales dashboard demo.
               </span>
             </div>
           </header>
 
           <div className="login-main-copy">
             <h1 className="login-hero-heading">
-              Log in to control your inventory in real time.
+              Review inventory and sales from one dashboard.
             </h1>
             <p className="login-hero-subtext">
-              Track stock levels, purchase orders, sales and locations from a
-              single clean dashboard designed for busy teams.
+              Review product stock, dashboard summaries and sales metrics. Connect an API service to display live data.
             </p>
           </div>
 
           <div className="login-stats-row">
             <div className="login-stat-card">
-              <div className="login-stat-label">Uptime</div>
-              <div className="login-stat-value">99.9%</div>
-              <div className="login-stat-foot">Across all branches</div>
+              <div className="login-stat-label">Pages</div>
+              <div className="login-stat-value">03</div>
+              <div className="login-stat-foot">Dashboard, products, sales</div>
             </div>
             <div className="login-stat-card">
-              <div className="login-stat-label">Items tracked</div>
-              <div className="login-stat-value">2.4k+</div>
-              <div className="login-stat-foot">Last 50 days</div>
+              <div className="login-stat-label">API</div>
+              <div className="login-stat-value">REST</div>
+              <div className="login-stat-foot">Axios integration</div>
             </div>
             <div className="login-stat-card">
-              <div className="login-stat-label">Snapshots</div>
-              <div className="login-stat-value">Live</div>
-              <div className="login-stat-foot">Warehouse view</div>
+              <div className="login-stat-label">Fallback</div>
+              <div className="login-stat-value">Sample</div>
+              <div className="login-stat-foot">Used when API is offline</div>
             </div>
           </div>
 
           <div className="login-bullets">
             <div className="login-bullet">
               <span className="login-bullet-dot" />
-              <span>Secure SSO-ready architecture</span>
+              <span>Demo login checked in the browser</span>
             </div>
             <div className="login-bullet">
               <span className="login-bullet-dot" />
-              <span>Role-based access for all staff accounts</span>
+              <span>Sample data is used when the API is unavailable</span>
             </div>
           </div>
         </section>
@@ -92,8 +91,7 @@ const LoginPage: React.FC = () => {
               Sign in to Business Inventory
             </h2>
             <p className="login-card-subtext">
-              Use your work email to access the admin console and branch
-              dashboards.
+              Use the demo sign-in to open the dashboard. This does not authenticate against a server.
             </p>
 
             <form className="login-form" onSubmit={handleSubmit}>

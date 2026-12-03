@@ -220,7 +220,7 @@ const SalesPage: React.FC = () => {
           <div className="bi-dashboard-card bi-sales-invoices-card">
             <header className="bi-dashboard-card-header">
               <p className="bi-dashboard-card-title">Recent invoices</p>
-              <button className="bi-products-button-ghost-small">
+              <button className="bi-products-button-ghost-small" disabled title="Invoice list view is not available yet">
                 View all
               </button>
             </header>

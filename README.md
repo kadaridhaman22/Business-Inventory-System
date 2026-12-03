@@ -1,16 +1,17 @@
 # Business Inventory System
 
-A React and TypeScript frontend for viewing inventory, product stock and sales performance. It connects to a separately hosted API; the backend source code is not included in this repository.
+A React and TypeScript frontend for viewing inventory, products, customers and sales performance. It connects to a separately hosted API; the backend source code is not included in this repository.
 
 ## Current features
 
 - Inventory dashboard with stock and order summaries
 - Product list with search and low-stock indicators
 - Sales dashboard with revenue metrics and recent invoices
+- Customer list with search, segment filters and local add-customer form
 - Frontend-only demo login
 - Sample data fallback when API requests fail
 
-The current UI is a demo. Login is checked in the browser and is not real authentication. The Add Product, Open Sales and report/filter controls are visual placeholders and do not currently perform actions. A customer page component exists but is not connected to the app routes.
+The login check runs in the browser and is not real authentication. Customer changes are stored only in page state and reset when the page reloads. Product creation is not available yet; sales date filters and report export are disabled until they are implemented.
 
 ## Tech stack
 
@@ -53,7 +54,7 @@ frontend/
 ├── src/
 │   ├── api/       # Axios client and API calls
 │   ├── mock/      # Sample inventory data
-│   └── pages/     # Login, dashboard, products, sales and an unrouted customers page
+│   └── pages/     # Login, dashboard, products, sales and customers
 ├── index.html
 └── package.json
 ```
